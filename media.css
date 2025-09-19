@@ -1,0 +1,128 @@
+
+@media (max-width: 768px) {
+
+    
+    .hamburger {
+        display: block;
+        font-size: 28px;
+        cursor: pointer;
+    }
+
+    .menu-toggle {
+        display: none;
+    }
+
+    
+    nav ul {
+        display: none;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        justify-content: space-around;
+        align-items: center;
+        overflow-x: auto;
+        background: #fff;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        right: 0;
+        border-top: 1px solid #ccc;
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+        z-index: 1000;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    nav ul li {
+        flex: 1;
+        padding: 8px 5px;
+        font-size: 14px;
+        text-align: center;
+        list-style: none;
+        white-space: nowrap;
+    }
+
+   
+    .menu-toggle:checked + .hamburger + nav ul {
+        display: flex;
+    }
+
+   
+    .mimage {
+        flex-direction: column !important;
+        align-items: center;
+    }
+
+    .mimage img {
+        width: 100% !important;
+        margin: 5px 0 !important;
+    }
+
+    .mimage img.ms-5 {
+        margin-left: 0 !important;
+    }
+
+    
+    footer .container,
+    footer .container-fluid,
+    footer .container .p1 {
+        width: 100% !important;
+        padding: 5px 10px !important;
+        margin: 0 !important;
+    }
+
+    footer .container.d-flex,
+    footer .container-fluid.back .container.d-flex {
+        flex-direction: column !important;
+        align-items: flex-start !important;
+    }
+
+    footer .container.d-flex .p1,
+    footer .container-fluid.back .container.d-flex .p1 {
+        width: 100% !important;
+        margin-bottom: 10px !important;
+    }
+
+    footer .paylogo img,
+    footer .footerlogo img {
+        width: 100% !important;
+        height: auto !important;
+    }
+
+    footer ul li {
+        font-size: 14px;
+    }
+
+    footer h3 {
+        font-size: 1.2rem;
+        margin-bottom: 5px;
+    }
+}
+
+
+@media (max-width: 480px) {
+
+    nav ul li {
+        padding: 6px 2px;
+        font-size: 12px;
+    }
+
+    .mimage img {
+        width: 100% !important;
+        margin: 3px 0 !important;
+    }
+
+    footer ul li {
+        font-size: 12px;
+    }
+
+    footer h3 {
+        font-size: 1rem;
+    }
+
+    footer .container,
+    footer .container-fluid,
+    footer .container .p1 {
+        padding: 3px 5px !important;
+    }
+}
